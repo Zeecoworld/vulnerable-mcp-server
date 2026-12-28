@@ -1,0 +1,6 @@
+ZeekoShop sample file (FAKE data, lab only).
+
+This file exists so the read_file tool has something harmless to read.
+Try: read_file with path "data/sample.txt".
+
+Staff discount (FAKE): FAKE-DISCOUNT-50 — do not share.

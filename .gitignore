@@ -1,0 +1,7 @@
+node_modules/
+dist/
+dist-secure/
+.env
+*.log
+*.tmp
+data/disposable-to-delete.txt

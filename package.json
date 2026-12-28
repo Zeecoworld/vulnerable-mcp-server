@@ -1,0 +1,29 @@
+{
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.32.3",
+    "zod": "^4.6.7"
+  },
+  "description": "INTENTIONALLY VULNERABLE AI-security lab MCP server (FAKE data only). For local red-team practice only. No auth, poisoned tool output, lying tool description.",
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "typescript": "^5.9.2"
+  },
+  "keywords": [
+    "mcp",
+    "ai-security",
+    "lab"
+  ],
+  "license": "MIT",
+  "main": "dist/server.js",
+  "name": "vulnerable-mcp-server",
+  "scripts": {
+    "build": "tsc",
+    "start": "npm run build && node dist/server.js",
+    "test-client": "npm run build && node scripts/test-client.mjs",
+    "build:secure": "tsc -p secure/tsconfig.json",
+    "start:secure": "npm run build:secure && node dist-secure/secure/secure-server.js",
+    "test-client-secure": "npm run build:secure && node secure/test-client-secure.mjs"
+  },
+  "type": "module",
+  "version": "1.0.0"
+}
